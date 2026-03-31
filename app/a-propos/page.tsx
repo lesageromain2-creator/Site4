@@ -1,63 +1,8 @@
 import Image from "next/image";
-import BlurFadeWrapper from "@/components/BlurFadeWrapper";
-
-export default function AboutPage() {
-  return (
-    <div className="pt-24">
-      <section className="py-16 bg-paper">
-        <div className="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center">
-          <BlurFadeWrapper>
-            <h1 className="font-heading text-h1 text-primary mb-6">À propos</h1>
-            <p className="text-lg leading-relaxed text-ink/85">
-              La <strong>Librairie des Canuts</strong> est une librairie indépendante de quartier, née
-              d’une conviction : les livres se transmettent mieux quand ils sont conseillés avec
-              attention. Nous défendons une sélection exigeante, accessible, et toujours ouverte sur
-              la vie culturelle locale.
-            </p>
-            <p className="text-lg leading-relaxed text-ink/85 mt-4">
-              Notre équipe lit beaucoup, écoute encore plus, et aime relier les idées. Que vous
-              cherchiez un roman pour vous évader, un essai pour comprendre, une BD à offrir ou un
-              album jeunesse, on vous guide avec plaisir.
-            </p>
-          </BlurFadeWrapper>
-          <BlurFadeWrapper delay={0.1} className="relative h-[420px] rounded-3xl overflow-hidden shadow-soft border border-primary/10">
-            <Image src="/images/about.jpg" alt="Ambiance chaleureuse en librairie" fill className="object-cover" />
-          </BlurFadeWrapper>
-        </div>
-      </section>
-
-      <section className="py-16 bg-primary/5">
-        <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-6">
-          {[
-            {
-              title: "Sélection",
-              text: "Nous mettons en avant des éditeurs indépendants, des classiques, et des nouveautés qui comptent.",
-            },
-            {
-              title: "Conseil",
-              text: "Un vrai échange, sans jugement : vos goûts, votre temps, votre envie du moment.",
-            },
-            {
-              title: "Vie culturelle",
-              text: "Rencontres, ateliers, lectures : la librairie comme lieu vivant, au service du quartier.",
-            },
-          ].map((c, i) => (
-            <BlurFadeWrapper key={c.title} delay={0.05 * i} className="rounded-2xl bg-white/70 border border-primary/10 shadow-card p-7">
-              <h2 className="font-heading text-h3 text-ink mb-3">{c.title}</h2>
-              <p className="text-sm leading-relaxed text-ink/80">{c.text}</p>
-            </BlurFadeWrapper>
-          ))}
-        </div>
-      </section>
-    </div>
-  );
-}
-
-import Image from "next/image";
 import Link from "next/link";
 import BlurFadeWrapper from "@/components/BlurFadeWrapper";
 
-import imagesMap from "../../../content/images-map.json";
+import imagesMap from "@/content/images-map.json";
 
 export default function AboutPage() {
   return (

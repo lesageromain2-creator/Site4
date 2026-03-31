@@ -1,0 +1,15 @@
+{
+  "name": "Librairie des Canuts",
+  "address": "8 Rue de la Martinière, 69001 Lyon",
+  "lat": 45.7676,
+  "lng": 4.8331,
+  "phone": "04 78 27 10 22",
+  "email": "bonjour@librairie-des-canuts.fr",
+  "hours": {
+    "mar_sam": { "label": "Mar–Sam", "hours": "10h–19h" },
+    "dim": { "label": "Dimanche", "hours": "10h–13h" },
+    "lun": { "label": "Lundi", "hours": "Fermé" }
+  },
+  "transport": "Métro C — Croix-Paquet · Bus C13/C18 · Station Vélo’v à proximité"
+}
+

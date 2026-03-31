@@ -1,72 +1,8 @@
 import Image from "next/image";
-import BlurFadeWrapper from "@/components/BlurFadeWrapper";
-
-const SERVICES = [
-  {
-    title: "Sélections & coups de cœur",
-    text: "Tables thématiques, nouveautés, classiques, pépites : une sélection pensée pour donner envie de lire, sans bruit.",
-    image: "/images/service-1.jpg",
-  },
-  {
-    title: "Conseils de libraires",
-    text: "Vous nous dites ce que vous cherchez (ou ce que vous ressentez) et on vous propose 2–3 pistes vraiment adaptées.",
-    image: "/images/service-2.jpg",
-  },
-  {
-    title: "Commandes & réservations",
-    text: "Un titre précis, une édition particulière, un cadeau : on commande et on vous tient au courant, simplement.",
-    image: "/images/service-3.jpg",
-  },
-  {
-    title: "Rencontres & animations",
-    text: "Dédicaces, discussions, ateliers : des moments pour rencontrer des auteurs et faire vivre le quartier.",
-    image: "/images/gallery-1.jpg",
-  },
-];
-
-export default function ServicesPage() {
-  return (
-    <div className="pt-24">
-      <section className="py-16 bg-paper">
-        <div className="max-w-6xl mx-auto px-4">
-          <BlurFadeWrapper>
-            <h1 className="font-heading text-h1 text-primary mb-6">Services</h1>
-            <p className="text-lg leading-relaxed text-ink/85 max-w-3xl">
-              Une librairie indépendante, c’est un lieu de conseils, de découvertes et de liens. Voici
-              ce que nous proposons au quotidien — en boutique et autour de la boutique.
-            </p>
-          </BlurFadeWrapper>
-        </div>
-      </section>
-
-      <section className="py-16 bg-primary/5">
-        <div className="max-w-6xl mx-auto px-4 grid gap-8">
-          {SERVICES.map((s, i) => (
-            <BlurFadeWrapper
-              key={s.title}
-              delay={0.05 * i}
-              className="grid lg:grid-cols-2 gap-8 items-center rounded-3xl bg-white/70 border border-primary/10 shadow-card p-8"
-            >
-              <div className={i % 2 === 1 ? "lg:order-2" : ""}>
-                <h2 className="font-heading text-h2 text-ink mb-3">{s.title}</h2>
-                <p className="text-ink/80 leading-relaxed">{s.text}</p>
-              </div>
-              <div className={`relative h-72 rounded-2xl overflow-hidden shadow-soft border border-primary/10 ${i % 2 === 1 ? "lg:order-1" : ""}`}>
-                <Image src={s.image} alt={s.title} fill className="object-cover" />
-              </div>
-            </BlurFadeWrapper>
-          ))}
-        </div>
-      </section>
-    </div>
-  );
-}
-
-import Image from "next/image";
 import Link from "next/link";
 import BlurFadeWrapper from "@/components/BlurFadeWrapper";
 
-import imagesMap from "../../../content/images-map.json";
+import imagesMap from "@/content/images-map.json";
 
 const SERVICES = [
   {

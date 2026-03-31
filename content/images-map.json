@@ -1,0 +1,23 @@
+{
+  "hero": "/images/hero.jpg",
+  "about": "/images/about.jpg",
+  "services": {
+    "service-1": "/images/service-1.jpg",
+    "service-2": "/images/service-2.jpg",
+    "service-3": "/images/service-3.jpg"
+  },
+  "gallery": {
+    "gallery-1": "/images/gallery-1.jpg"
+  },
+  "lyon": {
+    "lyon-1": "/images/lyon-1.jpg",
+    "lyon-2": "/images/lyon-2.jpg",
+    "lyon-3": "/images/lyon-3.jpg"
+  },
+  "confiance": {
+    "confiance-1": "/images/confiance-1.jpg",
+    "confiance-2": "/images/confiance-2.jpg",
+    "confiance-3": "/images/confiance-3.jpg"
+  }
+}
+

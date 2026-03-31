@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Camille R.",
+    "role": "Lectrice — Croix-Rousse",
+    "text": "Une librairie comme on les aime : des rayons clairs, une sélection pointue et surtout des conseils vrais, adaptés à ce que vous avez envie de lire. J’y reviens toujours pour découvrir une pépite.",
+    "rating": 5,
+    "date": "février 2026"
+  },
+  {
+    "name": "Thomas M.",
+    "role": "Étudiant — Lyon 1",
+    "text": "J’ai commandé deux ouvrages introuvables ailleurs : arrivés rapidement, bien emballés, et on m’a même proposé une alternative au cas où. Accueil chaleureux, sans pression.",
+    "rating": 5,
+    "date": "janvier 2026"
+  },
+  {
+    "name": "Nadia B.",
+    "role": "Passionnée de BD",
+    "text": "Le coin BD/jeunesse est super bien pensé, avec des coups de cœur affichés par thème. Les libraires prennent le temps, et ça fait toute la différence.",
+    "rating": 5,
+    "date": "décembre 2025"
+  },
+  {
+    "name": "Julien S.",
+    "role": "Habitant des pentes",
+    "text": "J’ai assisté à une rencontre d’auteur : ambiance intimiste, échanges riches, et une organisation impeccable. On sent que la librairie fait vivre le quartier.",
+    "rating": 5,
+    "date": "novembre 2025"
+  },
+  {
+    "name": "Élise P.",
+    "role": "Club de lecture",
+    "text": "Le club lecture est mon rendez-vous préféré du mois. Discussions bienveillantes, sélections variées, et toujours un petit conseil pour repartir avec un livre en plus.",
+    "rating": 5,
+    "date": "octobre 2025"
+  }
+]
+

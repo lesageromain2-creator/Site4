@@ -3,6 +3,7 @@
 import { useState } from "react";
 import BlurFadeWrapper from "@/components/BlurFadeWrapper";
 import { api } from "@/lib/api";
+import address from "@/content/address.json";
 
 export default function ContactPage() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -110,73 +111,19 @@ export default function ContactPage() {
           <h2 className="font-heading text-2xl">Infos</h2>
           <div className="mt-5 space-y-2 text-white/85">
             <p>
-              <strong>Adresse :</strong> 8 Rue de la Martinière, 69001 Lyon
+              <strong>Adresse :</strong> {address.address}
             </p>
             <p>
-              <strong>Tél :</strong> 04 78 27 10 22
+              <strong>Tél :</strong> {address.phone}
             </p>
             <p>
-              <strong>Email :</strong> bonjour@librairie-des-canuts.fr
+              <strong>Email :</strong> {address.email}
             </p>
             <p className="mt-4 text-white/75 text-sm">
               <strong>Horaires :</strong> Mar–Sam 10h–19h · Dim 10h–13h · Lun fermé
             </p>
           </div>
         </div>
-      </BlurFadeWrapper>
-    </div>
-  );
-}
-
-import BlurFadeWrapper from "@/components/BlurFadeWrapper";
-import ContactForm from "@/components/ContactForm";
-import MapSection, { type AddressData } from "@/components/MapSection";
-import { readSiteJson } from "@/lib/content";
-
-export default async function ContactPage() {
-  const address = await readSiteJson<AddressData>("address.json");
-
-  return (
-    <div className="pt-24">
-      <section className="py-16 bg-paper">
-        <div className="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-start">
-          <BlurFadeWrapper>
-            <h1 className="font-heading text-h1 text-primary mb-6">Contact</h1>
-            <p className="text-lg leading-relaxed text-ink/85">
-              Une question, une commande, une demande pour un événement ou le club lecture ? Écrivez-nous
-              — on répond rapidement.
-            </p>
-            <div className="mt-8 space-y-2 text-sm text-ink/85">
-              <p>
-                <strong>Adresse :</strong> {address.address}
-              </p>
-              {address.phone ? (
-                <p>
-                  <strong>Tél :</strong>{" "}
-                  <a className="underline decoration-primary/30 hover:decoration-primary" href={`tel:${address.phone}`}>
-                    {address.phone}
-                  </a>
-                </p>
-              ) : null}
-              {address.email ? (
-                <p>
-                  <strong>Email :</strong>{" "}
-                  <a className="underline decoration-primary/30 hover:decoration-primary" href={`mailto:${address.email}`}>
-                    {address.email}
-                  </a>
-                </p>
-              ) : null}
-            </div>
-          </BlurFadeWrapper>
-
-          <BlurFadeWrapper delay={0.1} className="rounded-3xl bg-white/70 border border-primary/10 shadow-card p-8">
-            <ContactForm />
-          </BlurFadeWrapper>
-        </div>
-      </section>
-
-      <BlurFadeWrapper>
-        <MapSection data={address} />
       </BlurFadeWrapper>
     </div>
   );

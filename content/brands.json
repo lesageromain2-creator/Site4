@@ -1,0 +1,9 @@
+[
+  { "name": "Éditions des Pentes", "tagline": "Voix lyonnaises & récits urbains", "color": "#2F3E46", "initials": "EP" },
+  { "name": "Maison Papier Ivoire", "tagline": "Beaux-livres & arts graphiques", "color": "#52796F", "initials": "PI" },
+  { "name": "Atelier du Roman", "tagline": "Littérature contemporaine", "color": "#3A5A40", "initials": "AR" },
+  { "name": "Éditions Saône", "tagline": "Essais & sciences humaines", "color": "#354F52", "initials": "ES" },
+  { "name": "Collection Dorure", "tagline": "Classiques & patrimoine", "color": "#B08968", "initials": "CD" },
+  { "name": "Jeunesse des Canuts", "tagline": "Albums, BD & imaginaire", "color": "#6B705C", "initials": "JC" }
+]
+
