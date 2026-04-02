@@ -7,10 +7,10 @@ import BrandLogosCarousel from "@/components/BrandLogosCarousel";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import MapSection from "@/components/MapSection";
 
-import brands from "../../content/brands.json";
-import reviews from "../../content/reviews.json";
-import addressData from "../../content/address.json";
-import imagesMap from "../../content/images-map.json";
+import brands from "../content/brands.json";
+import reviews from "../content/reviews.json";
+import addressData from "../content/address.json";
+import imagesMap from "../content/images-map.json";
 
 export default function HomePage() {
   return (
