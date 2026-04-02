@@ -14,7 +14,7 @@ import imagesMap from "../content/images-map.json";
 
 export default function HomePage() {
   return (
-    <div className="pt-24">
+    <div className="pt-23">
       <section className="relative min-h-[calc(100vh-96px)] flex items-center">
         <Image
           src={imagesMap.hero}

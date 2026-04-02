@@ -26,7 +26,7 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 text-white transition-all duration-300 ${
-        scrolled ? "bg-primary/95 backdrop-blur-md shadow-lg py-3" : "bg-transparent py-5"
+        scrolled ? "bg-primary/95 backdrop-blur-md shadow-lg py-3" : "bg-primary/95 py-5"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
